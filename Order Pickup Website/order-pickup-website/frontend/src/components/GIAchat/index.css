@@ -1,0 +1,355 @@
+.gia-chat-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+}
+
+/* Chat Button */
+.gia-chat-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff8a00, #ff4d00);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.gia-chat-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.gia-button-icon {
+  width: 28px;
+  height: 28px;
+  color: white;
+}
+
+/* Chat Window */
+.gia-chat-window {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 360px;
+  height: 600px;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: slide-up 0.3s ease;
+  z-index: 1001;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Chat Header */
+.gia-chat-header {
+  background-color: white;
+  padding: 16px;
+  border-bottom: 1px solid #f0f0f0;
+  position: relative;
+  z-index: 2;
+}
+
+.gia-close-button {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 20px;
+  color: #666;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.gia-close-button:hover {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.gia-chat-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.gia-more-options {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+  z-index: 1;
+}
+
+.gia-logo {
+  margin-right: 8px;
+}
+
+.gia-logo-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff8a00, #ff4d00);
+}
+
+.gia-chat-title h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.gia-beta-tag {
+  font-size: 12px;
+  color: #666;
+  margin-top: -2px;
+}
+
+/* Chat Content */
+.gia-chat-content {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  background-color: #f9f9f9;
+}
+
+.gia-welcome-message {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.gia-avatar {
+  margin-right: 10px;
+}
+
+.gia-avatar-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ff8a00;
+}
+
+.gia-welcome-message h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.gia-deals-section,
+.gia-shopping-section {
+  margin-bottom: 24px;
+}
+
+.gia-deals-section h3,
+.gia-shopping-section h3 {
+  font-size: 18px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.gia-deal-option {
+  background-color: white;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.gia-deal-option:hover {
+  background-color: #f0f9ff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.gia-deal-option span {
+  color: #0066c0;
+  font-size: 16px;
+  flex: 1;
+}
+
+.gia-deal-icon {
+  font-size: 20px;
+  margin-left: 8px;
+}
+
+/* Chat Input */
+.gia-chat-input {
+  padding: 12px 16px;
+  background-color: white;
+  border-top: 1px solid #f0f0f0;
+}
+
+.gia-chat-input form {
+  display: flex;
+  align-items: center;
+}
+
+.gia-chat-input input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 24px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.gia-chat-input input:focus {
+  border-color: #0066c0;
+}
+
+.gia-chat-input button {
+  background: none;
+  border: none;
+  color: #0066c0;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  margin-left: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gia-chat-input button svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Mobile Responsive*/
+@media (max-width: 480px) {
+  .gia-chat-container {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    top: auto;
+    width: 100vw;
+    z-index: 1000;
+  }
+
+  .gia-chat-button {
+    position: fixed;
+    bottom: 64px;
+    right: 10px;
+    width: 52px;
+    height: 52px;
+    z-index: 1002;
+  }
+
+  .gia-button-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .gia-chat-window {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    border-radius: 0;
+    max-width: none;
+    max-height: none;
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    animation: none;
+  }
+
+  .gia-chat-header {
+    padding: 12px 30px;
+  }
+
+  .gia-close-button {
+    left: 12px;
+    width: 32px;
+    height: 32px;
+    font-size: 24px;
+    z-index: 10;
+  }
+
+  .gia-chat-title h3 {
+    font-size: 16px;
+  }
+
+  .gia-beta-tag {
+    font-size: 11px;
+  }
+
+  .gia-chat-content {
+    /* padding: 12px; */
+    overflow-y: auto;
+  }
+
+  .gia-welcome-message h2 {
+    font-size: 20px;
+  }
+
+  .gia-deals-section h3,
+  .gia-shopping-section h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .gia-deal-option {
+    /* padding: 12px; */
+    width: 86%;
+    font-size: 15px;
+  }
+
+  .gia-chat-input {
+    padding: 10px 12px;
+  }
+
+  .gia-chat-input input {
+    font-size: 13px;
+    padding: 10px 14px;
+  }
+
+  .gia-chat-input button {
+    width: 36px;
+    height: 36px;
+  }
+
+  .gia-chat-input button svg {
+    width: 20px;
+    height: 20px;
+  }
+}
